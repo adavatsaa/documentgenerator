@@ -96,15 +96,15 @@ Edit the `.env` file with your credentials:
 
 ```env
 # JIRA Configuration
-JIRA_API_TOKEN=ATATT3xFfGF04Np1ERhSa1YeBr8bGKbeIdW6p0zkcMhSYtzv3RsvsEvoHtWCBQtD4sMZ2tIENKZeNNpn7L0H2-McWZ40MLMrDS0dYuXyyyE8hxRlFqaBzo68Ecehojf0qQ-GxQQ7I9IixymNC2mnJUY5-h7AEaP1xmbFzBtPorQ91wmXW1HRFOY=4BFA8B39
-JIRA_EMAIL=vatsaada1@gmail.com
-JIRA_BASE_URL=https://vatsaada1.atlassian.net
+JIRA_API_TOKEN=
+JIRA_EMAIL=
+JIRA_BASE_URL=
 
 # OpenAI Configuration
 OPENAI_API_KEY=your_openai_api_key
 
 # Hugging Face Configuration
-HUGGINGFACE_API_KEY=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
+HUGGINGFACE_API_KEY=
 
 # Document Configuration
 DEFAULT_TEMPLATE_PATH=src/templates/release_notes_template.docx
