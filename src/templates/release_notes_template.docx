@@ -1,0 +1,10 @@
+Release Notes
+Sprint: {sprintId}
+Date: {date}
+
+{% for section in sections %}
+## {section.title}
+{% for item in section.content %}
+- {item.text}
+{% endfor %}
+{% endfor %} 
